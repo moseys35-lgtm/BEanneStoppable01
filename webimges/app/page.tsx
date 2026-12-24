@@ -6,6 +6,7 @@ import { WhyChoose } from "@/components/why-choose"
 import { Gallery } from "@/components/gallery"
 import { Booking } from "@/components/booking"
 import { SiteFooter } from "@/components/site-footer"
+import { ContactBubble } from "@/components/contact-bubble"
 
 export default function HomePage() {
   return (
@@ -20,6 +21,7 @@ export default function HomePage() {
         <Booking />
       </main>
       <SiteFooter />
+      <ContactBubble />
     </>
   )
 }

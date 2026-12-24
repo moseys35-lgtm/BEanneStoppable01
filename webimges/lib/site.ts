@@ -9,6 +9,14 @@ export const images = {
     { src: `${RAW_IMAGES}/gallery3.jpeg`, alt: "Anne setting up on a seated resistance machine" },
     { src: `${RAW_IMAGES}/gallery2.jpeg`, alt: "Anne working through a seated machine press" },
   ],
+  // Clip lives in the repo's webimges folder: upload annwebvid.mp4 to main and it appears in the gallery.
+  video: `${RAW_IMAGES}/annwebvid.mp4`,
+  videoPoster: `${RAW_IMAGES}/gallery3.jpeg`,
+  videoImageFallbacks: [
+    `${RAW_IMAGES}/annwebvid.jpeg`,
+    `${RAW_IMAGES}/annwebvid.jpg`,
+    `${RAW_IMAGES}/annwebvid.png`,
+  ],
 } as const
 
 const whatsappMessage = "Hi Anne, I would like to book a training session."
@@ -22,3 +30,13 @@ export const site = {
   emailHref: `mailto:annewamboi713@gmail.com?subject=${encodeURIComponent("Training enquiry — BeAnneStoppable")}`,
   location: "Eldoret, Kenya",
 } as const
+
+// Update these profile URLs when Anne's official handles are confirmed.
+export const socials = [
+  { key: "instagram", label: "Instagram", href: "https://www.instagram.com/beannestoppable" },
+  { key: "facebook", label: "Facebook", href: "https://www.facebook.com/beannestoppable" },
+  { key: "tiktok", label: "TikTok", href: "https://www.tiktok.com/@beannestoppable" },
+  { key: "youtube", label: "YouTube", href: "https://www.youtube.com/@beannestoppable" },
+] as const
+
+export type SocialKey = (typeof socials)[number]["key"]

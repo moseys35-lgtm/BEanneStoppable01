@@ -12,7 +12,7 @@ const footerLinks = [
 export function SiteFooter() {
   return (
     <footer className="bg-background">
-      <div className="mx-auto max-w-7xl px-5 py-12 sm:px-8 lg:px-10">
+      <div className="mx-auto max-w-7xl px-5 pb-24 pt-12 sm:px-8 lg:px-10">
         <div className="flex flex-col gap-8 md:flex-row md:items-start md:justify-between">
           <div>
             <p className="font-display text-3xl uppercase leading-none">
