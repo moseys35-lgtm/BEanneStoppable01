@@ -1,17 +1,13 @@
 export const copy = {
   hero: {
-    eyebrow: "Personal training & fitness coaching — Eldoret, Kenya",
+    eyebrow: "Personal trainer in Eldoret, Kenya",
     titleTop: "Be Anne.",
     titleBottom: "Be unstoppable.",
     subheadline:
       "Strength coaching in Eldoret built for real life. Anne gives you a clear plan, honest coaching and the accountability to keep showing up — until progress becomes your normal.",
     primaryCta: "Book on WhatsApp",
     secondaryCta: "Call +254 726 443 505",
-    facts: [
-      { label: "Based in", value: "Eldoret, Kenya" },
-      { label: "Coaching", value: "In person & online" },
-      { label: "Bookings", value: "Phone, WhatsApp, email" },
-    ],
+    facts: [{ label: "Coaching", value: "In person & online" }],
     coachCard: { name: "Anne", role: "Coach & founder, Eldoret" },
   },
   marquee: {
