@@ -1,6 +1,6 @@
 export const copy = {
   hero: {
-    eyebrow: "Personal training & fitness coaching — Eldoret, Kenya",
+    eyebrow: "Personal trainer in Eldoret, Kenya",
     titleTop: "Be Anne.",
     titleBottom: "Be unstoppable.",
     subheadline:

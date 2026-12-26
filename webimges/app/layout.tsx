@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next"
 import { Anton, Manrope } from "next/font/google"
+import { images, siteUrl } from "@/lib/site"
 import "./globals.css"
 
 const anton = Anton({
@@ -16,32 +17,66 @@ const manrope = Manrope({
 })
 
 const description =
-  "Personal training and fitness coaching in Eldoret, Kenya. Strength coaching, online programmes and nutrition support with Anne. Book by phone, WhatsApp or email."
+  "Personal trainer in Eldoret, Kenya. Anne coaches one-to-one strength training, online fitness programmes and practical nutrition. Book on WhatsApp today."
+const title = "Personal Trainer in Eldoret | BeAnneStoppable"
 
 export const metadata: Metadata = {
-  title: "BeAnneStoppable | Personal Training & Fitness Coaching in Eldoret",
+  metadataBase: new URL(siteUrl),
+  title: {
+    default: title,
+    template: "%s | BeAnneStoppable",
+  },
   description,
+  applicationName: "BeAnneStoppable",
   keywords: [
     "personal trainer Eldoret",
+    "personal training Eldoret",
     "fitness coach Eldoret",
-    "gym coaching Kenya",
+    "female personal trainer Eldoret",
     "strength training Eldoret",
+    "strength and conditioning coach Kenya",
+    "gym coach Eldoret",
+    "one-on-one personal training Kenya",
+    "online fitness coach Kenya",
+    "online personal training Kenya",
+    "nutrition coach Eldoret",
+    "weight training coach Eldoret",
+    "personal trainer Uasin Gishu",
     "BeAnneStoppable",
   ],
+  alternates: {
+    canonical: "/",
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
+  },
   openGraph: {
-    title: "BeAnneStoppable | Personal Training in Eldoret",
+    title,
     description,
     type: "website",
     locale: "en_KE",
     siteName: "BeAnneStoppable",
+    url: "/",
     images: [
-      "https://raw.githubusercontent.com/moseys35-lgtm/BEanneStoppable01/main/webimges/gallery4.jpeg",
+      {
+        url: images.hero,
+        alt: "Anne, personal trainer in Eldoret, Kenya, training with dumbbells",
+      },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "BeAnneStoppable | Personal Training in Eldoret",
+    title,
     description,
+    images: [images.hero],
   },
 }
 
